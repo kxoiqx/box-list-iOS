@@ -1,0 +1,9 @@
+
+node_modules/
+ios/
+
+pudelka.sqlite
+capacitor.config.json
+
+iOS-App-IPA/
+iOS-App-IPA.zip
