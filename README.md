@@ -26,11 +26,11 @@ Lekka, hostowana lokalnie aplikacja do domowej inwentaryzacji i śledzenia zawar
 
 1. **Sklonuj repozytorium:**
    ```bash
-   git clone https://github.com/kxoiqx/box-list-iOS.git
-   cd box-list-iOS
+   git clone https://github.com/kxoiqx/spis-pudelek-iOS.git
+   cd spis-pudelek-iOS
    ```
 
-2. **Zainstaluj zależności:**
+2. **Zainstaluj Node Package Manager:**
    ```bash
    npm install
    ```
